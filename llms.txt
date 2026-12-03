@@ -1,6 +1,6 @@
 # Revstage
 
-> Revstage is a local-first BOM (bill of materials) control workspace for small hardware teams. Version 0.3.1 for Mac is available to download from this site.
+> Revstage is a local-first BOM (bill of materials) control workspace for small hardware teams. Version 0.4.0 for Mac is available to download from this site.
 
 ## Positioning
 
@@ -8,7 +8,7 @@ Revstage is being built for small hardware teams that have outgrown spreadsheet 
 
 Revstage is not an ERP, MRP, purchasing system, supplier quote service, hosted BOM cloud, or compliance product. Core BOM work is designed not to depend on a hosted cloud service or a server to run.
 
-## Features (0.3.1)
+## Features (0.4.0)
 
 - BOM import from CSV, TSV, XLSX and KiCad exports with reference-designator and quantity checks
 - Revision compare and engineering change orders (review, approve, release, audit trail)
@@ -17,13 +17,18 @@ Revstage is not an ERP, MRP, purchasing system, supplier quote service, hosted B
 - Inventory quantities and bin locations
 - BOM cost from imported DigiKey/Mouser quote exports or manual prices
 - Team sharing on the customer's own network (Team edition)
+- Organization-first navigation, a prioritized dashboard action inbox, and customizable workspace ordering
+- NPI builds, kitting, phase gates, cost/EAC, serialization, genealogy, yield, and defect analysis
+- Manufacturing release ZIP with SHA-256 manifest, BOM, AVL, and build artifacts
+- RoHS/REACH/MSL fields, lead-time/MOQ risk flags, IQC quarantine, and purchase-order lot receipts
+- Three-role access controls, audit-log exports, and hardened Electron fuses
 
 ## Availability and pricing
 
-- Mac (Apple silicon, macOS 12 or later): download from https://partspan.evelyn-ai.com/#download with a 14-day free trial.
-- Revstage Pro: US$100 per year, one person. Revstage Team: US$300 per year, up to 10 people.
+- Mac Direct (Apple silicon, macOS 12 or later): download the DMG or ZIP from https://partspan.evelyn-ai.com/#download with a 14-day free trial.
+- Revstage Pro: US$29 per year, one person. Revstage Team Local: US$149 per year flat for up to 10 seats.
 - Website purchases are sold by Polar; a license key is emailed right after purchase.
-- Mac App Store release is in review; iPad will follow.
+- For the current Mac App Store version and availability, check the listing.
 - The earlier public PartSpan v0.1.1 release is a legacy build.
 
 ## Privacy and support
