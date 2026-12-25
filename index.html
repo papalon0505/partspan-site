@@ -274,22 +274,47 @@
             <p class="eyebrow">App Store</p>
             <h2>Mac App Store availability</h2>
             <p>
-              Check the <a href="https://apps.apple.com/us/app/revstage-bom-eco-control/id6825196878?mt=12" rel="noopener">Mac App Store listing</a> for its current version and availability.
+              Prefer the Mac App Store? <strong>Revstage: BOM, ECO &amp; NPI</strong> is live on the
+              <a class="text-link" href="https://apps.apple.com/us/app/revstage-bom-eco-npi/id6825196878?mt=12" rel="noopener">Mac App Store</a>
+              with Universal support (Apple silicon + Intel) and encrypted local storage (Pro US$14.99/year, Team Local US$149.99/year).
             </p>
           </div>
         </div>
       </section>
 
       <section id="pilot" class="pilot section-shell">
-        <div>
-          <p class="eyebrow">Early evaluation</p>
+        <div class="pilot-copy">
+          <p class="eyebrow">Private team evaluation</p>
           <h2>Work with BOMs every week?</h2>
-          <p>Hardware teams can request a conversation about evaluating Revstage with a non-confidential workflow.</p>
+          <p>
+            Hardware teams can send a private evaluation inquiry directly to
+            <a class="text-link" href="mailto:support@evelyn-ai.com">support@evelyn-ai.com</a>
+            — no public GitHub issue and no third-party form tracker.
+          </p>
         </div>
-        <div class="pilot-action">
-          <a class="button button-primary" id="pilot-link" href="https://github.com/papalon0505/partspan-site/issues/new" rel="noopener">Request a pilot conversation</a>
-          <small>This opens a public GitHub issue. Do not post BOM files, customer names, credentials, proprietary part lists, or other confidential information.</small>
-        </div>
+        <form id="pilot-form" class="pilot-form" aria-label="Private Revstage evaluation inquiry">
+          <div class="pilot-field-row">
+            <label class="pilot-field">
+              <span>Team / role</span>
+              <input type="text" id="pilot-role" name="role" maxlength="80" placeholder="e.g., Hardware lead, 4-person PCB team" />
+            </label>
+            <label class="pilot-field">
+              <span>Current BOM tools</span>
+              <input type="text" id="pilot-tools" name="tools" maxlength="80" placeholder="e.g., KiCad 9 + Excel / Google Sheets" />
+            </label>
+          </div>
+          <label class="pilot-field">
+            <span>What would you like to evaluate?</span>
+            <textarea id="pilot-notes" name="notes" rows="2" maxlength="400" placeholder="e.g., Team Local LAN sharing, ECO sign-off, or NPI release packages (no confidential BOM data needed)"></textarea>
+          </label>
+          <div class="pilot-actions">
+            <button type="submit" class="button button-primary" id="pilot-submit">Open private email inquiry</button>
+            <button type="button" class="button button-secondary" id="pilot-copy">Copy inquiry text</button>
+          </div>
+          <p class="pilot-status" id="pilot-status" role="status" aria-live="polite">
+            Opens your email app addressed to support@evelyn-ai.com. Keep initial notes non-confidential.
+          </p>
+        </form>
       </section>
 
       <section class="legacy-note section-shell">

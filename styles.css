@@ -542,6 +542,80 @@ td:first-child {
   font-size: 0.76rem;
 }
 
+.pilot {
+  align-items: flex-start;
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+}
+
+.pilot-copy {
+  flex: 1 1 20rem;
+}
+
+.pilot-form {
+  flex: 1.2 1 26rem;
+  display: grid;
+  gap: 0.85rem;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 0.85rem;
+  background: var(--surface);
+}
+
+.pilot-field-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.pilot-field {
+  display: grid;
+  gap: 0.3rem;
+}
+
+.pilot-field span {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.pilot-field input,
+.pilot-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  padding: 0.55rem 0.7rem;
+  font: inherit;
+  font-size: 0.84rem;
+  color: var(--ink);
+  background: #ffffff;
+}
+
+.pilot-field input:focus,
+.pilot-field textarea:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+  border-color: var(--accent);
+}
+
+.pilot-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.pilot-status {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.76rem;
+}
+
+@media (max-width: 620px) {
+  .pilot-field-row {
+    grid-template-columns: 1fr;
+  }
+}
+
 .legacy-note {
   padding-top: 0;
   border-top: 0;

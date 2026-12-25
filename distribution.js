@@ -1,5 +1,6 @@
 (() => {
   const allowedKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'ref']
+  const CONTACT_EMAIL = 'support@evelyn-ai.com'
 
   function clean(value) {
     if (typeof value !== 'string') return ''
@@ -38,43 +39,64 @@
     }
   }
 
-  function buildPilotUrl(attribution) {
+  function buildInquiryBody(attribution) {
+    const role = (document.getElementById('pilot-role')?.value || '').trim() || '(not specified)'
+    const tools = (document.getElementById('pilot-tools')?.value || '').trim() || '(not specified)'
+    const notes = (document.getElementById('pilot-notes')?.value || '').trim() || '(not specified)'
+
     const lines = [
-      'I would like to discuss evaluating Revora with a real, non-confidential electronics BOM workflow.',
+      'Hi Revstage team,',
       '',
-      'Please do not include confidential BOMs, customer names, credentials, proprietary part lists, or other sensitive company information in this public issue.',
+      'We would like to discuss a private evaluation of Revstage for our hardware workflow.',
       '',
-      '### About the workflow',
-      '- Team / role:',
-      '- Current BOM process (for example Excel, Google Sheets, InvenTree, BOMIST, PLM):',
-      '- Approximate number of active products / BOMs:',
-      '- Main problem you want to evaluate with Revora:',
-      '',
-      '### Voluntary acquisition attribution',
+      'Workflow summary (non-confidential):',
+      `- Team / role: ${role}`,
+      `- Current BOM tools: ${tools}`,
+      `- Evaluation goals: ${notes}`,
     ]
 
     const entries = Object.entries(attribution)
-    if (entries.length === 0) {
-      lines.push('- Source: direct / unknown')
-    } else {
-      for (const [key, value] of entries) lines.push(`- ${key}: ${value}`)
+    if (entries.length > 0) {
+      lines.push('', 'Voluntary referral attribution:')
+      for (const [key, value] of entries) {
+        lines.push(`- ${key}: ${value}`)
+      }
     }
 
-    lines.push('', 'I understand this is a public GitHub issue and I will not post confidential company data.')
-
-    const url = new URL('https://github.com/papalon0505/partspan-site/issues/new')
-    url.searchParams.set('title', 'Revora pilot interest')
-    url.searchParams.set('body', lines.join('\n'))
-    return url.toString()
+    return lines.join('\n')
   }
 
   const attribution = readAttribution()
-  const pilotUrl = buildPilotUrl(attribution)
+  const form = document.getElementById('pilot-form')
+  const copyBtn = document.getElementById('pilot-copy')
+  const statusEl = document.getElementById('pilot-status')
 
-  const link = document.getElementById('pilot-link')
-  if (link) {
-    link.href = pilotUrl
-    link.target = '_blank'
-    link.rel = 'noopener'
+  if (form) {
+    form.addEventListener('submit', (event) => {
+      event.preventDefault()
+      const subject = 'Revstage Private Evaluation Inquiry'
+      const body = buildInquiryBody(attribution)
+      const mailto = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
+      window.location.href = mailto
+      if (statusEl) {
+        statusEl.textContent = `Opening your email client to ${CONTACT_EMAIL}. Using webmail? Click "Copy inquiry text" instead.`
+      }
+    })
+  }
+
+  if (copyBtn) {
+    copyBtn.addEventListener('click', async () => {
+      const text = `To: ${CONTACT_EMAIL}\nSubject: Revstage Private Evaluation Inquiry\n\n${buildInquiryBody(attribution)}`
+      try {
+        await navigator.clipboard.writeText(text)
+        if (statusEl) {
+          statusEl.textContent = `Copied inquiry template to clipboard. Paste into an email to ${CONTACT_EMAIL}.`
+        }
+      } catch {
+        if (statusEl) {
+          statusEl.textContent = `Email ${CONTACT_EMAIL} directly with your team size, BOM tools, and evaluation goals.`
+        }
+      }
+    })
   }
 })()
