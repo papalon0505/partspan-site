@@ -1,38 +1,44 @@
 # Revstage
 
-> Revstage is a local-first BOM (bill of materials) control workspace for small hardware teams. Version 0.4.0 for Mac is available to download from this site.
+> Revstage is a local-first BOM (bill of materials) control workspace for small hardware teams. Version 0.4.0 for Mac is available on the Mac App Store and as a direct Mac download from this site.
 
 ## Positioning
 
-Revstage is being built for small hardware teams that have outgrown spreadsheet BOMs. Its product direction focuses on released revisions, reference designators, approved manufacturer-part alternates, where-used context, and inventory locations in a workspace managed by the customer.
+Revstage is built for small hardware teams (1–10 engineers) that have outgrown spreadsheet BOMs. It focuses on released revisions, reference designators, approved manufacturer-part alternates, where-used context, inventory locations, and NPI manufacturing readiness in a workspace managed on the customer's Mac.
 
-Revstage is not an ERP, MRP, purchasing system, supplier quote service, hosted BOM cloud, or compliance product. Core BOM work is designed not to depend on a hosted cloud service or a server to run.
+Revstage is not an ERP, MRP, purchasing system, supplier quote service, hosted BOM cloud, or compliance product (no ITAR, EAR, CMMC, or SOC 2 certification is claimed). Core BOM work does not depend on a hosted cloud service or a developer-run server.
 
 ## Features (0.4.0)
 
-- BOM import from CSV, TSV, XLSX and KiCad exports with reference-designator and quantity checks
+- BOM import from KiCad 8/9 CSV, generic CSV, TSV, and XLSX with reference-designator expansion and quantity checks
 - Revision compare and engineering change orders (review, approve, release, audit trail)
-- Approved, conditional, and blocked alternate status
+- Approved, conditional, and blocked alternate status (AVL)
 - Where-used analysis across products and revisions
 - Inventory quantities and bin locations
 - BOM cost from imported DigiKey/Mouser quote exports or manual prices
-- Team sharing on the customer's own network (Team edition)
-- Organization-first navigation, a prioritized dashboard action inbox, and customizable workspace ordering
-- NPI builds, kitting, phase gates, cost/EAC, serialization, genealogy, yield, and defect analysis
+- Team Local sharing over the customer's own LAN or VPN (up to 10 seats; teammates join via browser, including iPad Safari)
+- Organization-first navigation, prioritized dashboard action inbox, and customizable workspace ordering
+- NPI builds, kitting with SMT overage, phase gates, cost/EAC, serialization, genealogy, yield, and defect analysis
 - Manufacturing release ZIP with SHA-256 manifest, BOM, AVL, and build artifacts
-- RoHS/REACH/MSL fields, lead-time/MOQ risk flags, IQC quarantine, and purchase-order lot receipts
-- Three-role access controls, audit-log exports, and hardened Electron fuses
+- RoHS/REACH/MSL tracking fields, lead-time/MOQ risk flags, IQC quarantine, and purchase-order lot receipts
+- Three-role access controls (RBAC), audit-log exports, and hardened Electron fuses
 
 ## Availability and pricing
 
-- Mac Direct (Apple silicon, macOS 12 or later): download the DMG or ZIP from https://partspan.evelyn-ai.com/#download with a 14-day free trial.
-- Revstage Pro: US$29 per year, one person. Revstage Team Local: US$149 per year flat for up to 10 seats.
-- Website purchases are sold by Polar; a license key is emailed right after purchase.
-- For the current Mac App Store version and availability, check the listing.
-- The earlier public PartSpan v0.1.1 release is a legacy build.
+- Mac Direct (Apple silicon, macOS 12 or later): download the signed & notarized DMG or ZIP from https://partspan.evelyn-ai.com/#download with a 14-day free trial.
+  - Revstage Pro: US$15 per year, one person (Holiday / New Year Offer through Jan 15, 2027).
+  - Revstage Team Local: US$149 per year flat for up to 10 seats.
+  - Website purchases are sold by Polar; a license key is emailed right after purchase.
+- Mac App Store (`Revstage: BOM, ECO & NPI`, Universal Apple silicon + Intel, macOS 12+, encrypted SQLCipher local database): https://apps.apple.com/us/app/revstage-bom-eco-npi/id6825196878?mt=12
+  - Revstage Pro: US$14.99/year (14-day introductory free trial).
+  - Revstage Team Local: US$149.99/year (up to 10 seats).
+- Native iPad App Store and Windows editions are not yet released; iPad teammates can join a Mac-hosted Team Local workspace via iPad Safari.
+- The earlier public PartSpan v0.1.1 release is preserved as a legacy artifact only.
 
-## Privacy and support
+## Privacy, support and private evaluation inquiries
 
-Revstage does not require hosted BOM storage. Privacy policy: https://partspan.evelyn-ai.com/privacy/ . Support: https://partspan.evelyn-ai.com/support/ .
+Revstage does not require hosted BOM storage and includes no website analytics or third-party trackers.
+- Privacy policy: https://partspan.evelyn-ai.com/privacy/
+- Support & private commercial inquiries: https://partspan.evelyn-ai.com/support/ (`support@evelyn-ai.com`)
 
 This public site does not contain or link to the private product source code.
