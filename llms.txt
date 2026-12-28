@@ -1,6 +1,6 @@
 # Revstage
 
-> Revstage is a local-first BOM (bill of materials) control workspace for small hardware teams. Version 0.4.0 for Mac is available on the Mac App Store and as a direct Mac download from this site.
+> Revstage is a local-first BOM (bill of materials) control workspace for small hardware teams. Version 0.4.0 for Mac is available for existing customers. One-time purchase release is in preparation; new purchases are not yet open.
 
 ## Positioning
 
@@ -25,13 +25,10 @@ Revstage is not an ERP, MRP, purchasing system, supplier quote service, hosted B
 
 ## Availability and pricing
 
-- Mac Direct (Apple silicon, macOS 12 or later): download the signed & notarized DMG or ZIP from https://partspan.evelyn-ai.com/#download with a 14-day free trial.
-  - Revstage Pro: US$15 per year, one person (Holiday / New Year Offer through Jan 15, 2027).
-  - Revstage Team Local: US$149 per year flat for up to 10 seats.
-  - Website purchases are sold by Polar; a license key is emailed right after purchase.
-- Mac App Store (`Revstage: BOM, ECO & NPI`, Universal Apple silicon + Intel, macOS 12+, encrypted SQLCipher local database): https://apps.apple.com/us/app/revstage-bom-eco-npi/id6825196878?mt=12
-  - Revstage Pro: US$14.99/year (14-day introductory free trial).
-  - Revstage Team Local: US$149.99/year (up to 10 seats).
+- Planned new pricing: Revstage Pro US$15 one-time purchase for one person; Revstage Team Local US$50 one-time purchase for up to 10 seats. No free trial or recurring renewal for the new offering. New checkout and the matching released build are not yet available; the prices are not currently purchasable.
+- Mac Direct (Apple silicon, macOS 12 or later): existing licensed customers can reinstall the signed & notarized version 0.4.0 DMG or ZIP from https://partspan.evelyn-ai.com/#download. This release uses the previous licensing model.
+- Mac App Store edition (`Revstage: BOM, ECO & NPI`, Universal Apple silicon + Intel, macOS 12+, encrypted SQLCipher local database): one-time purchases are not yet available. Existing purchasers should reinstall or restore using the same Apple Account. Local store price tiers will be confirmed when new products are available.
+- Existing licenses, subscriptions and already-started trials retain their original terms. Support and restoration details: https://partspan.evelyn-ai.com/support/#purchases.
 - Native iPad App Store and Windows editions are not yet released; iPad teammates can join a Mac-hosted Team Local workspace via iPad Safari.
 - The earlier public PartSpan v0.1.1 release is preserved as a legacy artifact only.
 
