@@ -21,6 +21,12 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Keep the new pricing and purchase-help anchor targets clear of the sticky header. */
+#pricing,
+#purchases {
+  scroll-margin-top: 8rem;
+}
+
 body {
   margin: 0;
   background: var(--paper);
