@@ -44,7 +44,7 @@
     <main>
       <section class="hero">
         <div class="hero-copy">
-          <p class="status-pill"><span aria-hidden="true"></span> One-time purchase release in preparation</p>
+          <p class="status-pill"><span aria-hidden="true"></span> Paid Mac downloads</p>
           <p class="eyebrow">BOM control for small hardware teams</p>
           <h1 style="overflow-wrap: anywhere">From KiCad BOM to Manufacturing-Ready Data — 100% Local</h1>
           <p class="lead">
@@ -55,7 +55,7 @@
             <a class="button button-primary" href="#features">Explore the product</a>
             <a class="button button-secondary" href="#pricing">View pricing</a>
           </div>
-          <p class="hero-note">Planned Pro US$15 · Team Local US$50 · One-time purchases, no trial. New purchases are not yet open.</p>
+          <p class="hero-note">Pro US$15 · Team Local US$50 · One-time purchase, no trial.</p>
         </div>
 
         <div class="preview-card" aria-label="Illustrative BOM workspace preview with sample data">
@@ -234,10 +234,10 @@
             <p class="eyebrow">Paid download</p>
             <h2>Buy Revstage before downloading.</h2>
             <p>
-              Revstage will be available as a one-time purchase: Pro US$15 for one person, or Team Local US$50 for up to 10 seats. A completed purchase is required to download. There is no free download or trial.
+              A completed purchase is required to download Revstage. There is no free installer or trial.
             </p>
-            <p>Paid checkout and its matching release are not available yet. Downloads will open after the one-time products and delivery have been verified.</p>
-            <a class="button button-secondary" href="/support/#purchases">Purchase and existing-customer help</a>
+            <p>Buy Pro for US$15 or Team Local for US$50 once. After purchase, get your installer from the Polar Customer Portal.</p>
+            <a class="button button-secondary" href="#pricing">View paid plans</a>
           </div>
           <span class="availability-badge"><span aria-hidden="true"></span> Paid purchase required</span>
         </div>
@@ -252,11 +252,13 @@
               <strong>Revstage Pro</strong>, US$15 one-time purchase: full editing for one person.<br />
               <strong>Revstage Team Local</strong>, US$50 one-time purchase for up to 10 seats: a shared workspace hosted on your Mac for your own network.
             </p>
-            <p>These are the planned new purchase prices. Checkout is not yet available at these prices. Existing purchases and already-started trials retain their original terms.</p>
-            <!-- RELEASE GATE: Add purchase links only after the new non-recurring Polar products, license activation, and matching released Mac build have been verified. Never reuse annual checkout links for these prices. -->
+            <p>Online checkout is being prepared. After purchase, get your installer from the Polar Customer Portal.</p>
             <div class="hero-actions">
-              <a class="button button-secondary" href="/support/#purchases">Purchase questions and existing licenses</a>
+              <button class="button button-primary" type="button" data-purchase-plan="pro" data-price-usd="15" disabled>Pro · US$15 · Coming soon</button>
+              <button class="button button-secondary" type="button" data-purchase-plan="team" data-price-usd="50" disabled>Team Local · US$50 · Coming soon</button>
             </div>
+            <p id="purchase-status" class="data-note" role="status" aria-live="polite"></p>
+            <p><a class="text-link" href="/support/#purchases">Purchase questions and existing customer help</a></p>
           </div>
         </div>
       </section>
@@ -298,5 +300,7 @@
       <p>Local-first BOM control for small hardware teams.</p>
       <p><a class="text-link" href="/privacy/">Privacy</a> · <a class="text-link" href="/support/">Support</a></p>
     </footer>
+    <script src="/purchase-config.js" defer></script>
+    <script src="/purchase.js" defer></script>
   </body>
 </html>

@@ -26,7 +26,7 @@ Revstage is not an ERP, MRP, purchasing system, supplier quote service, hosted B
 ## Availability and pricing
 
 - New Mac purchase: Revstage Pro US$15 one-time for one person; Revstage Team Local US$50 one-time for up to 10 seats. No free download, free trial, or recurring renewal is offered for the new purchase model.
-- Website checkout and the matching paid download are not available yet. Do not use public legacy release links as the new purchase path.
+- Website checkout is being prepared. After a paid purchase, customers get the installer from the authenticated Polar Customer Portal. This website does not provide installer files.
 - Mac App Store edition (`Revstage: BOM, ECO & NPI`, Universal Apple silicon + Intel, macOS 12+, encrypted SQLCipher local database): the one-time paid version is not yet available. Existing Apple Account purchases can be restored in the App Store.
 - Existing licenses, subscriptions and already-started trials retain their original terms. Support and restoration details: https://partspan.evelyn-ai.com/support/#purchases.
 - Native iPad App Store and Windows editions are not yet released; iPad teammates can join a Mac-hosted Team Local workspace via iPad Safari.
