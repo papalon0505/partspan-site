@@ -26,7 +26,10 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Assemble public website files
-        run: bash scripts/build-public-site.sh "$RUNNER_TEMP/public-site"
+        env:
+          REVSTAGE_PRO_CHECKOUT_URL: ${{ vars.REVSTAGE_PRO_CHECKOUT_URL }}
+          REVSTAGE_TEAM_CHECKOUT_URL: ${{ vars.REVSTAGE_TEAM_CHECKOUT_URL }}
+        run: bash scripts/build-public-site.sh "$RUNNER_TEMP/public-site" --require-checkout
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
