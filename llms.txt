@@ -1,6 +1,6 @@
 # Revstage
 
-> Revstage is a local-first BOM (bill of materials) control workspace for small hardware teams. New Mac downloads require a completed one-time purchase. There is no free download or trial. Checkout and the matching release are still in preparation.
+> Revstage is a local-first BOM (bill of materials) control workspace for small hardware teams. Buy the Apple silicon Mac app once, then download the DMG and get the license key from the Polar Customer Portal.
 
 ## Positioning
 
@@ -25,11 +25,10 @@ Revstage is not an ERP, MRP, purchasing system, supplier quote service, hosted B
 
 ## Availability and pricing
 
-- New Mac purchase: Revstage Pro US$15 one-time for one person; Revstage Team Local US$50 one-time for up to 10 seats. No free download, free trial, or recurring renewal is offered for the new purchase model.
-- Website checkout is being prepared. After a paid purchase, customers get the installer from the authenticated Polar Customer Portal. This website does not provide installer files.
-- Mac App Store edition (`Revstage: BOM, ECO & NPI`, Universal Apple silicon + Intel, macOS 12+, encrypted SQLCipher local database): the one-time paid version is not yet available. Existing Apple Account purchases can be restored in the App Store.
-- Existing licenses, subscriptions and already-started trials retain their original terms. Support and restoration details: https://partspan.evelyn-ai.com/support/#purchases.
-- Native iPad App Store and Windows editions are not yet released; iPad teammates can join a Mac-hosted Team Local workspace via iPad Safari.
+- Revstage Pro costs US$15 once for one person. Revstage Team Local costs US$50 once for up to 10 seats. No free download or trial is offered.
+- The Mac app requires Apple silicon (M1 or later) and macOS 12 Monterey or later.
+- After purchase, sign in to the Polar Customer Portal with the order email to download the DMG and retrieve the license key. Install the app, open Local Workspace, choose Activate License, and paste the key.
+- Team Local sharing runs on the customer's Mac and supports browser access over their own LAN or VPN.
 
 ## Privacy and purchase support
 
